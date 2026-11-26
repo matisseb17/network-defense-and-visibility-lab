@@ -2,6 +2,7 @@
 
 > **Blueprint de détection, filtrage et observabilité** — Articulation d'outils complémentaires sur plusieurs couches du modèle OSI pour réduire la surface d'exposition, limiter le bruit réseau et accélérer la détection d'incidents.
 
+Note de confidentialité : Ce dépôt présente une architecture générique et anonymisée à but illustratif et pédagogique. Aucune donnée réelle, IP de production, configuration sensible ou information confidentielle n'y figure.
 ---
 
 ## 1. Contexte & Problématique
@@ -50,4 +51,4 @@ network-defense-and-visibility-lab/
     ├── defense-in-depth-flow.md   # Diagramme Mermaid des couches (périmètre, WAF, détection, SIEM, labo)
     └── incident-triage-workflow.md  # Étapes de qualification, confinement, éradication et retour d'expérience
 
-Note de confidentialité : Ce dépôt présente une architecture générique et anonymisée à but illustratif et pédagogique. Aucune donnée réelle, IP de production, configuration sensible ou information confidentielle n'y figure.
+
