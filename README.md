@@ -49,3 +49,5 @@ network-defense-and-visibility-lab/
 └── docs/
     ├── defense-in-depth-flow.md   # Diagramme Mermaid des couches (périmètre, WAF, détection, SIEM, labo)
     └── incident-triage-workflow.md  # Étapes de qualification, confinement, éradication et retour d'expérience
+
+Note de confidentialité : Ce dépôt présente une architecture générique et anonymisée à but illustratif et pédagogique. Aucune donnée réelle, IP de production, configuration sensible ou information confidentielle n'y figure.
